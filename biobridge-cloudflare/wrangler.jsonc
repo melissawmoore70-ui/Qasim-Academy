@@ -1,0 +1,31 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "biobridge-eacademy",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-16",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "not_found_handling": "none",
+    "run_worker_first": ["/", "/admin", "/api/*", "/media/*", "/verify/*"]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "biobridge-eacademy",
+      "database_id": "00000000-0000-0000-0000-000000000001",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "FILES",
+      "bucket_name": "biobridge-eacademy-files"
+    }
+  ],
+  "vars": {
+    "ALLOWED_HOSTS": "localhost,127.0.0.1,*.workers.dev,*.pages.dev,*.e2b.app"
+  },
+  "observability": { "enabled": true }
+}
