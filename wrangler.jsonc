@@ -14,7 +14,7 @@
     {
       "binding": "DB",
       "database_name": "biobridge-eacademy",
-      "database_id": "00000000-0000-0000-0000-000000000001",
+      "database_id": "2eb71c55-36b4-4e38-84b2-31ee14da3a07",
       "migrations_dir": "migrations"
     }
   ],
